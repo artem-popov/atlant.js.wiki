@@ -19,7 +19,9 @@ Atlant.js
 
 
 Настройки
-##verbose
+##setupConsole
+{ error, action, render, server }
+
 ##await
 ##use
 ##set
