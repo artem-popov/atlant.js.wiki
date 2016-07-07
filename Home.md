@@ -28,6 +28,7 @@ Atlant.js
 ###await
 Данная настройка в случае true запрещает прерывать XHR при смене роута. 
 По умолчанию: false.
+
     atlant.await(true)
 
 ###use
