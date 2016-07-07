@@ -10,33 +10,33 @@ Atlant.js
 
 В Атланте есть следующие сущности:
 
-##Настройки
-##Команды
-##Утилиты
-##Роуты
-##Потоки
-##События
+###Настройки
+###Команды
+###Утилиты
+###Роуты
+###Потоки
+###События
 
 
-Настройки
+#Настройки
 
-##setConsoleProfile  
+###setConsoleProfile  
 Данная настройка позволяет отрегулировать, какие типы отладочных сообщений Атлант должен выводить. 
 
     atlant.setConsoleProfile({ error: true, action: true, render: true, server: true })
 
-##await
+###await
 Данная настройка в случае true запрещает прерывать XHR при смене роута. 
 По умолчанию: false.
     atlant.await(true)
 
-##use
+###use
 Позволяет задать рендер, которым Атлант будет пользоваться. Выбор невелик, используйте всегда
 
     import React from 'React/addons';
     atlant.use( new this.atlant.renders.react(React));
 
-##set
+###set
 Указывает Атланту наименование view, которое будет использоваться по умолчанию. Т.е. вместо:
 
     atlant.stream().draw(() => <div></div>, 'mainView').end()
@@ -46,22 +46,22 @@ Atlant.js
     atlant.set('mainView').stream().draw(() => <div></div>).end();
 
 
-##setContext
+###setContext
 Нужно задавать контекст для Атланта, чтобы он мог использовать нужные объекты для history и location.
 
 Передавайте на сервере в .setContext() req и res - объекты "запроса" и "ответа", полученные от middleware функции express:
           atlant.setContext({req, res})
 
-Команды:
+#Команды:
 
-##attach
-##destroy
-##publish
-##stringify
+###attach
+###destroy
+###publish
+###stringify
 
-Утилиты
-##utils
+#Утилиты
+###utils
 
-События:
+#События:
 
-#onRenderEnd
+###onRenderEnd
