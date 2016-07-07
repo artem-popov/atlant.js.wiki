@@ -51,6 +51,7 @@ Atlant.js
 Нужно задавать контекст для Атланта, чтобы он мог использовать нужные объекты для history и location.
 
 Передавайте на сервере в .setContext() req и res - объекты "запроса" и "ответа", полученные от middleware функции express:
+
           atlant.setContext({req, res})
 
 #Команды:
